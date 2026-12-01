@@ -117,7 +117,7 @@ Example response from the API reference, abridged.
     {
       "asin": "B09DFCB66S",
       "title": "Wireless Earbuds, Bluetooth 5.3, Noise Cancelling",
-      "image": "https://m.media-amazon.com/images/I/…jpg",
+      "image": "https://m.media-amazon.com/images/I/61SUj2aKoEL.jpg",
       "price": 79.99,
       "currency": "USD",
       "rating": 4.4,
